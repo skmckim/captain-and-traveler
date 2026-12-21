@@ -29,7 +29,15 @@ if (profile === 'Gail' || profile === 'Glenn') {
 }
 restore()
 function save(){try{localStorage.voyages1=JSON.stringify(data)}catch{ok=false}}
-function go(p){location.hash=p}
+function go(p){
+ if(p==='Explore' && ['#Favorites','#Passport','#Explore',''].includes(location.hash)){
+   collection='All journeys'
+   who().last=collection
+   save()
+   if(!location.hash || location.hash==='#Explore'){render();scrollTo(0,0);return}
+ }
+ location.hash=p
+}
 function fav(i){let f=who().f;if(f.includes(i))f.splice(f.indexOf(i),1);else f.push(i);save();render()}
 function stamp(i){who().v[i]=new Date().toLocaleDateString();save();render()}
 function photo(i){
@@ -41,7 +49,7 @@ if(i>=6)return '<span class="scene"><img loading="lazy" alt="" src="https://i.yt
 return '<span class="photo" style="--x:'+i%2*100+'%;--y:'+Math.floor(i/2)*50+'%"></span>'}
 function render(){
 let p=location.hash.slice(1)||'Explore',i=Number(p),u=who(),n=data.name
-nav.innerHTML=['Explore','Favorites','Passport'].map(x=>'<button aria-pressed="'+(x===p)+'" onclick="if(this===nav.firstChild){filterCards(Object.keys(groups)[0])}go(this.textContent)">'+x+'</button>').join('')
+nav.innerHTML=['Explore','Favorites','Passport'].map(x=>'<button aria-pressed="'+(x===p)+'" onclick="go(this.textContent)">'+x+'</button>').join('')
 let s='<div class=row><label>For <select onchange="data.name=this.value;restore();save();render()"><option '+(n=='Gail'?'selected':'')+'>Gail</option><option '+(n=='Glenn'?'selected':'')+'>Glenn</option></select></label><button onclick="note.showModal()">Christmas card</button></div>'
 if(trips[i]){
 let [title,place,desc,q,info]=trips[i],f=u.f.includes(i)
