@@ -1,0 +1,543 @@
+[
+  {
+    "id": 0,
+    "title": "Night on the Seine",
+    "place": "Paris",
+    "type": "River cruise",
+    "source": "j2WqtdfFzmw",
+    "note": "",
+    "collections": [
+      "Gail’s Paris"
+    ],
+    "zone": ""
+  },
+  {
+    "id": 1,
+    "title": "Crossing the Caribbean",
+    "place": "Caribbean Sea",
+    "type": "Silent sailing · 20 min",
+    "source": "bfcI7xRRbr4",
+    "note": "",
+    "collections": [
+      "Glenn’s logbook"
+    ],
+    "zone": ""
+  },
+  {
+    "id": 2,
+    "title": "Streets of Montmartre",
+    "place": "Paris",
+    "type": "Walk",
+    "source": "yqOlY5uBBbo",
+    "note": "",
+    "collections": [
+      "Gail’s Paris"
+    ],
+    "zone": ""
+  },
+  {
+    "id": 3,
+    "title": "Seven hours under sail",
+    "place": "Open water",
+    "type": "Sailing sounds · 7 hr",
+    "source": "BtymGGCvhTQ",
+    "note": "",
+    "collections": [
+      "Glenn’s logbook"
+    ],
+    "zone": ""
+  },
+  {
+    "id": 4,
+    "title": "Along the Grand Canal",
+    "place": "Venice",
+    "type": "Boat ride",
+    "source": "5gVle5IpZ-Q",
+    "note": "",
+    "collections": [
+      "Across Europe"
+    ],
+    "zone": ""
+  },
+  {
+    "id": 5,
+    "title": "Christmas markets",
+    "place": "Vienna",
+    "type": "Walk",
+    "source": "Tl1vTXnJUuI",
+    "note": "",
+    "collections": [
+      "Christmas"
+    ],
+    "zone": ""
+  },
+  {
+    "id": 6,
+    "title": "Sunset on the Gulf",
+    "place": "Panama City Beach",
+    "type": "Wave sounds",
+    "source": "S5sbI1TnUlc",
+    "note": "",
+    "collections": [
+      "Glenn’s logbook",
+      "Panama City Beach",
+      "A window away"
+    ],
+    "zone": ""
+  },
+  {
+    "id": 7,
+    "title": "Westminster to Tower Bridge",
+    "place": "London",
+    "type": "Walk",
+    "source": "WfqVGQec70w",
+    "note": "",
+    "collections": [
+      "England",
+      "Across Europe"
+    ],
+    "zone": ""
+  },
+  {
+    "id": 8,
+    "title": "Grand Lagoon",
+    "place": "Panama City Beach",
+    "type": "Live cam · Capt. Anderson’s Marina",
+    "source": "https://www.captandersonsmarina.com/live-webcam",
+    "note": "The marina camera changes angles throughout the day. For a view down the lagoon, try 1 to 2:45 p.m. Central.",
+    "collections": [
+      "PCB live cams",
+      "Glenn’s logbook",
+      "Panama City Beach"
+    ],
+    "zone": "America/Chicago"
+  },
+  {
+    "id": 9,
+    "title": "Luxembourg Gardens",
+    "place": "Paris",
+    "type": "Walk",
+    "source": "bibZZXvk-UE",
+    "note": "",
+    "collections": [
+      "Gail’s Paris"
+    ],
+    "zone": ""
+  },
+  {
+    "id": 10,
+    "title": "A day under sail",
+    "place": "Caribbean Sea",
+    "type": "Sailing",
+    "source": "YSQP-Qf9eRk",
+    "note": "",
+    "collections": [
+      "Glenn’s logbook"
+    ],
+    "zone": ""
+  },
+  {
+    "id": 11,
+    "title": "A Cotswolds village",
+    "place": "England",
+    "type": "Walk",
+    "source": "nETF7L9s8G4",
+    "note": "",
+    "collections": [
+      "England",
+      "Across Europe"
+    ],
+    "zone": ""
+  },
+  {
+    "id": 12,
+    "title": "Along the shore",
+    "place": "Panama City Beach",
+    "type": "Walk",
+    "source": "n7XtK3qC64Q",
+    "note": "",
+    "collections": [
+      "Glenn’s logbook",
+      "Panama City Beach"
+    ],
+    "zone": ""
+  },
+  {
+    "id": 13,
+    "title": "Inside Notre-Dame",
+    "place": "Paris",
+    "type": "Cathedral visit",
+    "source": "v_mYs1KG7XM",
+    "note": "",
+    "collections": [
+      "Gail’s Paris"
+    ],
+    "zone": ""
+  },
+  {
+    "id": 14,
+    "title": "South China Sea",
+    "place": "Offshore",
+    "type": "Real-time sailing",
+    "source": "zaIBNC-ROjM",
+    "note": "",
+    "collections": [
+      "Glenn’s logbook"
+    ],
+    "zone": ""
+  },
+  {
+    "id": 15,
+    "title": "The Royal Crescent",
+    "place": "Bath, England",
+    "type": "Walk",
+    "source": "zM73N8SZ0yU",
+    "note": "",
+    "collections": [
+      "England",
+      "Across Europe"
+    ],
+    "zone": ""
+  },
+  {
+    "id": 16,
+    "title": "An evening in Paris",
+    "place": "Paris",
+    "type": "Walk & bike ride",
+    "source": "fKgP6JGAM_A",
+    "note": "",
+    "collections": [
+      "Gail’s Paris"
+    ],
+    "zone": ""
+  },
+  {
+    "id": 17,
+    "title": "The Exumas from above",
+    "place": "Bahamas",
+    "type": "Aerial film",
+    "source": "XJYm9fEFfo4",
+    "note": "",
+    "collections": [
+      "Glenn’s logbook"
+    ],
+    "zone": ""
+  },
+  {
+    "id": 18,
+    "title": "Through the Swiss Alps",
+    "place": "Switzerland",
+    "type": "Train ride",
+    "source": "bpZqLm-eDOw",
+    "note": "",
+    "collections": [
+      "Across Europe"
+    ],
+    "zone": ""
+  },
+  {
+    "id": 19,
+    "title": "The Tuileries and Louvre",
+    "place": "Paris",
+    "type": "Walk",
+    "source": "q651Ppx0QcE",
+    "note": "",
+    "collections": [
+      "Gail’s Paris"
+    ],
+    "zone": ""
+  },
+  {
+    "id": 20,
+    "title": "A quiet marina",
+    "place": "Harbor",
+    "type": "Ambient sounds",
+    "source": "dI272-EXKek",
+    "note": "",
+    "collections": [
+      "Glenn’s logbook",
+      "A window away"
+    ],
+    "zone": ""
+  },
+  {
+    "id": 21,
+    "title": "Christmas lights in Paris",
+    "place": "Paris",
+    "type": "Holiday tour",
+    "source": "us-oghTOlY8",
+    "note": "",
+    "collections": [
+      "Gail’s Paris",
+      "Christmas"
+    ],
+    "zone": ""
+  },
+  {
+    "id": 22,
+    "title": "Saint-Germain-des-Prés",
+    "place": "Paris",
+    "type": "Walk",
+    "source": "vwnYjtCTYCM",
+    "note": "",
+    "collections": [
+      "Gail’s Paris"
+    ],
+    "zone": ""
+  },
+  {
+    "id": 23,
+    "title": "Under the palms",
+    "place": "Island beach",
+    "type": "Ocean sounds",
+    "source": "BNTs6-pNFRk",
+    "note": "",
+    "collections": [
+      "A window away"
+    ],
+    "zone": ""
+  },
+  {
+    "id": 24,
+    "title": "Christmas lights in London",
+    "place": "England",
+    "type": "Walk",
+    "source": "VDT75D5bhJg",
+    "note": "",
+    "collections": [
+      "England",
+      "Christmas"
+    ],
+    "zone": ""
+  },
+  {
+    "id": 25,
+    "title": "Morning after the rain",
+    "place": "Paris",
+    "type": "Walk",
+    "source": "U1QLKTKiYz0",
+    "note": "",
+    "collections": [
+      "Gail’s Paris"
+    ],
+    "zone": ""
+  },
+  {
+    "id": 26,
+    "title": "Birdsong on the lake",
+    "place": "Mountains",
+    "type": "Nature sounds · 3 hr",
+    "source": "E_kuQ7IClek",
+    "note": "",
+    "collections": [
+      "A window away"
+    ],
+    "zone": ""
+  },
+  {
+    "id": 27,
+    "title": "Christmas markets by day",
+    "place": "Strasbourg",
+    "type": "Walk",
+    "source": "07LDvkp7jgc",
+    "note": "",
+    "collections": [
+      "Christmas"
+    ],
+    "zone": ""
+  },
+  {
+    "id": 28,
+    "title": "An island in the Aegean",
+    "place": "Santorini",
+    "type": "Walk",
+    "source": "0s7s5L7Qct0",
+    "note": "",
+    "collections": [
+      "Across Europe"
+    ],
+    "zone": ""
+  },
+  {
+    "id": 29,
+    "title": "Rain against the glass",
+    "place": "City window",
+    "type": "Rain sounds",
+    "source": "49fErPmYx_Q",
+    "note": "",
+    "collections": [
+      "A window away"
+    ],
+    "zone": ""
+  },
+  {
+    "id": 30,
+    "title": "Christmas in the Old Town",
+    "place": "Prague",
+    "type": "Walk",
+    "source": "lHUV9K1EI9g",
+    "note": "",
+    "collections": [
+      "Christmas"
+    ],
+    "zone": ""
+  },
+  {
+    "id": 31,
+    "title": "A day in Rome",
+    "place": "Italy",
+    "type": "Walk",
+    "source": "cH1E97JIyUo",
+    "note": "",
+    "collections": [
+      "Across Europe"
+    ],
+    "zone": ""
+  },
+  {
+    "id": 32,
+    "title": "A window on the Grand Canal",
+    "place": "Venice",
+    "type": "Webcam",
+    "source": "zKGzYuT5tg0",
+    "note": "",
+    "collections": [
+      "A window away"
+    ],
+    "zone": "Europe/Rome"
+  },
+  {
+    "id": 33,
+    "title": "Snow at the window",
+    "place": "Winter view",
+    "type": "Ambience",
+    "source": "w8w-uz38CO0",
+    "note": "",
+    "collections": [
+      "A window away"
+    ],
+    "zone": ""
+  },
+  {
+    "id": 34,
+    "title": "Hills of Tuscany",
+    "place": "Italy",
+    "type": "Scenery & music",
+    "source": "xNpJdqLb9wY",
+    "note": "",
+    "collections": [
+      "Across Europe",
+      "A window away"
+    ],
+    "zone": ""
+  },
+  {
+    "id": 35,
+    "title": "Lower Grand Lagoon",
+    "place": "Panama City Beach",
+    "type": "Live cam · Skyline Webcams",
+    "source": "https://www.skylinewebcams.com/webcam/united-states/florida/panama-city-beach/panama-city-beach.html",
+    "note": "Look out across the lower lagoon and keep an eye out for passing boats.",
+    "collections": [
+      "PCB live cams",
+      "Glenn’s logbook",
+      "Panama City Beach"
+    ],
+    "zone": "America/Chicago"
+  },
+  {
+    "id": 36,
+    "title": "M.B. Miller County Pier",
+    "place": "Panama City Beach",
+    "type": "Live cam · Visit Panama City Beach",
+    "source": "https://www.visitpanamacitybeach.com/webcam/",
+    "note": "Select the first video on the page for the view from the pier.",
+    "collections": [
+      "PCB live cams",
+      "Glenn’s logbook",
+      "Panama City Beach"
+    ],
+    "zone": "America/Chicago"
+  },
+  {
+    "id": 37,
+    "title": "Sunset cannon",
+    "place": "Panama City Beach",
+    "type": "Live cam · Schooners",
+    "source": "https://www.schooners.com/multimedia/sunsetcam.htm",
+    "note": "Tune in just before sunset for the countdown and cannon blast.",
+    "collections": [
+      "PCB live cams",
+      "Glenn’s logbook",
+      "Panama City Beach"
+    ],
+    "zone": "America/Chicago"
+  },
+  {
+    "id": 38,
+    "title": "Beach and surf",
+    "place": "Panama City Beach",
+    "type": "Live cam · Schooners",
+    "source": "https://www.schooners.com/multimedia/beachcam.htm",
+    "note": "Spend a few minutes watching the waves roll in.",
+    "collections": [
+      "PCB live cams",
+      "Glenn’s logbook",
+      "Panama City Beach"
+    ],
+    "zone": "America/Chicago"
+  },
+  {
+    "id": 39,
+    "title": "Pineapple Willy’s",
+    "place": "Panama City Beach",
+    "type": "Live cam · Pineapple Willy’s",
+    "source": "https://pwillys.com/watch/beach-cams/",
+    "note": "Tap Select Camera to switch between the East Pier, West Pier and Shoreline views.",
+    "collections": [
+      "PCB live cams",
+      "Glenn’s logbook",
+      "Panama City Beach"
+    ],
+    "zone": "America/Chicago"
+  },
+  {
+    "id": 40,
+    "title": "Eiffel Tower",
+    "place": "Paris",
+    "type": "Live cam · Skyline Webcams",
+    "source": "https://www.skylinewebcams.com/en/webcam/france/ile-de-france/paris/tour-eiffel.html",
+    "note": "Look across the rooftops toward the Eiffel Tower. Try an afternoon visit from Alabama to see Paris after dark.",
+    "collections": [
+      "Paris live cams",
+      "Gail’s Paris"
+    ],
+    "zone": "Europe/Paris"
+  },
+  {
+    "id": 41,
+    "title": "The Seine and Notre-Dame",
+    "place": "Paris",
+    "type": "Live cam · Skyline Webcams",
+    "source": "https://www.skylinewebcams.com/en/webcam/france/ile-de-france/paris/seine-et-notre-dame.html",
+    "note": "Watch the Seine and Notre-Dame live, or take a recorded tour inside the cathedral.",
+    "collections": [
+      "Paris live cams",
+      "Gail’s Paris"
+    ],
+    "zone": "Europe/Paris"
+  },
+  {
+    "id": 42,
+    "title": "Sacré-Cœur in Montmartre",
+    "place": "Paris",
+    "type": "Live cam · YouTube",
+    "source": "https://www.youtube.com/watch?v=bnp-e484Ksc",
+    "note": "Look across the rooftops of Montmartre toward the white domes of Sacré-Cœur.",
+    "collections": [
+      "Paris live cams",
+      "Gail’s Paris"
+    ],
+    "zone": "Europe/Paris"
+  }
+]
