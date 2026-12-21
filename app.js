@@ -19,6 +19,14 @@ try{data=JSON.parse(localStorage.voyages1||'null')||data;localStorage.voyages1=J
 const main=document.querySelector('main'),nav=document.querySelector('nav'),note=document.querySelector('dialog'),who=()=>data[data.name]
 if(!data.camUpdate){for(let person of [data.Gail,data.Glenn]){person.f=person.f.filter(id=>id!==8);delete person.v[8]}data.camUpdate=true;save()}
 function restore(){collection=Object.hasOwn(groups,who().last)?who().last:'All journeys'}
+const ticket = new URL(location.href)
+const profile = ticket.searchParams.get('profile')
+if (profile === 'Gail' || profile === 'Glenn') {
+  data.name = profile
+  save()
+  ticket.searchParams.delete('profile')
+  history.replaceState(null, '', ticket.href)
+}
 restore()
 function save(){try{localStorage.voyages1=JSON.stringify(data)}catch{ok=false}}
 function go(p){location.hash=p}
